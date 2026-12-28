@@ -1,0 +1,27 @@
+<svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="trackGrad" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="40" y1="12" x2="1160" y2="12" stroke="url(#trackGrad)" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="-180" y="10.5" width="180" height="3" rx="1.5" fill="url(#beamGrad)">
+    <animate attributeName="x" values="-180;1200" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="600" cy="12" r="4" fill="#34d399">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

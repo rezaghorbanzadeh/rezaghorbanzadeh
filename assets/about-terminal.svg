@@ -1,0 +1,65 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .line1 { opacity: 0; animation: reveal 8s infinite; animation-delay: 0s; }
+    .line2 { opacity: 0; animation: reveal 8s infinite; animation-delay: 0.3s; }
+    .line3 { opacity: 0; animation: reveal 8s infinite; animation-delay: 0.6s; }
+    .line4 { opacity: 0; animation: reveal 8s infinite; animation-delay: 0.9s; }
+    .line5 { opacity: 0; animation: reveal 8s infinite; animation-delay: 1.2s; }
+    .line6 { opacity: 0; animation: reveal 8s infinite; animation-delay: 1.5s; }
+    .cursor { animation: cursorBlink 1s step-end infinite; }
+
+    @keyframes reveal {
+      0%, 5% { opacity: 0; transform: translateX(-6px); }
+      12%, 92% { opacity: 1; transform: translateX(0px); }
+      100% { opacity: 0; }
+    }
+    @keyframes cursorBlink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect x="2" y="2" width="1196" height="266" rx="14" fill="#0b101b" stroke="url(#termBorder)" stroke-width="1.6"/>
+  <!-- Top Bar -->
+  <path d="M 2 16 C 2 8.268 8.268 2 16 2 H 1184 C 1191.73 2 1198 8.268 1198 16 V 40 H 2 V 16 Z" fill="#131b2e"/>
+  <circle cx="26" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="21" r="6" fill="#27c93f"/>
+  <text x="600" y="25" text-anchor="middle" fill="#64748b" font-family="Consolas, monospace" font-size="13" font-weight="600">
+    reza@backend-node: ~/about-me.json
+  </text>
+
+  <!-- Terminal Prompt & JSON Output -->
+  <text x="34" y="72" fill="#34d399" font-family="Consolas, monospace" font-size="15" font-weight="700">
+    ➜  ~ <tspan fill="#e2e8f0">cat about_reza.json</tspan>
+  </text>
+
+  <g font-family="Consolas, monospace" font-size="14.5">
+    <text x="34" y="102" fill="#94a3b8" class="line1">{</text>
+    <text x="58" y="126" class="line2">
+      <tspan fill="#38bdf8">"role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Backend Developer · Database Engineer · Automation Architect"</tspan><tspan fill="#94a3b8">,</tspan>
+    </text>
+    <text x="58" y="150" class="line3">
+      <tspan fill="#38bdf8">"backend"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#6ee7b7">"PHP"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"Laravel"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"C#"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">".NET"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"REST APIs"</tspan><tspan fill="#94a3b8">],</tspan>
+    </text>
+    <text x="58" y="174" class="line4">
+      <tspan fill="#38bdf8">"databases"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#6ee7b7">"SQL Server"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"PostgreSQL"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"MySQL"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"Redis"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#6ee7b7">"MongoDB"</tspan><tspan fill="#94a3b8">],</tspan>
+    </text>
+    <text x="58" y="198" class="line5">
+      <tspan fill="#38bdf8">"automation"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c4b5fd">"GitHub Actions"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"n8n"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"Docker"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"Queues &amp; Cron"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"CI/CD Pipelines"</tspan><tspan fill="#94a3b8">],</tspan>
+    </text>
+    <text x="58" y="222" class="line6">
+      <tspan fill="#38bdf8">"philosophy"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#f472b6">"Clean code on the server, tuned indexes in the DB, zero manual repetition."</tspan>
+    </text>
+    <text x="34" y="246" fill="#94a3b8" class="line6">}  <tspan fill="#34d399" font-weight="700">➜</tspan> <tspan class="cursor" fill="#38bdf8">█</tspan></text>
+  </g>
+</svg>

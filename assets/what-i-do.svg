@@ -1,0 +1,87 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .gear-spin {
+      transform-origin: 48px 46px;
+      animation: rotateGear 8s linear infinite;
+    }
+    .db-pulse1 { animation: dbGlow 2.4s ease-in-out infinite; }
+    .db-pulse2 { animation: dbGlow 2.4s ease-in-out infinite 0.5s; }
+    .db-pulse3 { animation: dbGlow 2.4s ease-in-out infinite 1.0s; }
+    .bolt-pulse { animation: boltFlash 2s ease-in-out infinite; }
+    .card-hover { transition: all 0.3s ease; }
+
+    @keyframes rotateGear {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes dbGlow {
+      0%, 100% { stroke-opacity: 0.45; fill-opacity: 0.1; }
+      50% { stroke-opacity: 1; fill-opacity: 0.32; }
+    }
+    @keyframes boltFlash {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+  </style>
+
+  <!-- Card 1: Backend Development -->
+  <g transform="translate(0, 4)">
+    <rect x="2" y="2" width="380" height="220" rx="16" fill="#0d1322" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="2" y="2" width="380" height="4" rx="2" fill="#38bdf8"/>
+    <!-- Animated Gear -->
+    <g class="gear-spin">
+      <circle cx="48" cy="46" r="14" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+      <circle cx="48" cy="46" r="6" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+    </g>
+    <text x="76" y="52" fill="#f8fafc" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="19" font-weight="700">Backend Engineering</text>
+    <text x="26" y="92" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Scalable APIs with <tspan fill="#7dd3fc" font-weight="600">PHP / Laravel</tspan></text>
+    <text x="26" y="120" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Enterprise apps with <tspan fill="#7dd3fc" font-weight="600">C# / .NET</tspan></text>
+    <text x="26" y="148" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Clean Architecture, Auth &amp; Security</text>
+    <text x="26" y="176" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Microservices &amp; Event-Driven Design</text>
+    <rect x="26" y="192" width="110" height="4" rx="2" fill="#38bdf8" fill-opacity="0.7">
+      <animate attributeName="width" values="60;180;60" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 2: Database Architecture -->
+  <g transform="translate(410, 4)">
+    <rect x="2" y="2" width="380" height="220" rx="16" fill="#0d1322" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="2" y="2" width="380" height="4" rx="2" fill="#34d399"/>
+    <!-- Animated Database Stack -->
+    <g transform="translate(30, 28)">
+      <ellipse cx="18" cy="8" rx="15" ry="5.5" fill="#10b981" stroke="#34d399" stroke-width="1.8" class="db-pulse1"/>
+      <path d="M 3 16 C 3 19.5 33 19.5 33 16" fill="none" stroke="#34d399" stroke-width="1.8" class="db-pulse2"/>
+      <path d="M 3 24 C 3 27.5 33 27.5 33 24" fill="none" stroke="#34d399" stroke-width="1.8" class="db-pulse3"/>
+      <path d="M 3 8 V 24 M 33 8 V 24" stroke="#34d399" stroke-width="1.8"/>
+    </g>
+    <text x="76" y="52" fill="#f8fafc" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="19" font-weight="700">Database Engineering</text>
+    <text x="26" y="92" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• <tspan fill="#6ee7b7" font-weight="600">SQL Server, PostgreSQL &amp; MySQL</tspan></text>
+    <text x="26" y="120" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• High-speed caching with <tspan fill="#6ee7b7" font-weight="600">Redis</tspan></text>
+    <text x="26" y="148" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Schema design, Indexing &amp; Query Tuning</text>
+    <text x="26" y="176" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Transactions, Backups &amp; Migrations</text>
+    <rect x="26" y="192" width="110" height="4" rx="2" fill="#34d399" fill-opacity="0.7">
+      <animate attributeName="width" values="180;70;180" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card 3: Automation & DevOps -->
+  <g transform="translate(820, 4)">
+    <rect x="2" y="2" width="380" height="220" rx="16" fill="#0d1322" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="2" y="2" width="380" height="4" rx="2" fill="#a78bfa"/>
+    <!-- Animated Lightning / Automation -->
+    <g transform="translate(48, 46)">
+      <g class="bolt-pulse" style="transform-origin: 0 0;">
+        <circle cx="0" cy="0" r="17" fill="#8b5cf6" fill-opacity="0.15" stroke="#a78bfa" stroke-width="1.6"/>
+        <path d="M 2 -10 L -6 1 H 1 L -2 10 L 6 -1 H -1 Z" fill="#fde68a" stroke="#fbbf24" stroke-width="1" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <text x="76" y="52" fill="#f8fafc" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="19" font-weight="700">Automation &amp; DevOps</text>
+    <text x="26" y="92" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• <tspan fill="#c4b5fd" font-weight="600">GitHub Actions, CI/CD &amp; Docker</tspan></text>
+    <text x="26" y="120" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Workflow automation with <tspan fill="#c4b5fd" font-weight="600">n8n &amp; Bots</tspan></text>
+    <text x="26" y="148" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Background Queues, Cron &amp; Workers</text>
+    <text x="26" y="176" fill="#94a3b8" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13.5">• Automated Testing &amp; Deployments</text>
+    <rect x="26" y="192" width="110" height="4" rx="2" fill="#a78bfa" fill-opacity="0.7">
+      <animate attributeName="width" values="80;200;80" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
