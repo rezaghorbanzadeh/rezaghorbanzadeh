@@ -134,9 +134,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rezaghorbanzadeh/rezaghorbanzadeh/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rezaghorbanzadeh/rezaghorbanzadeh/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rezaghorbanzadeh/rezaghorbanzadeh/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rezaghorbanzadeh/rezaghorbanzadeh/main/assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rezaghorbanzadeh/rezaghorbanzadeh/main/assets/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="./assets/github-snake-dark.svg" />
   </picture>
 </div>
 
